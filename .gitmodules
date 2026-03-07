@@ -1,0 +1,3 @@
+[submodule "robstride_hardware_interface"]
+	path = robstride_hardware_interface
+	url = https://github.com/shdmsrkd/robstride_hardware_interface.git
