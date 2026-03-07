@@ -6,6 +6,7 @@ sudo ip link set can0 up type can bitrate 1000000
 
 3. 상태 확인
 ip link show can0
+
 설치 후
 
 터미널 창 3개 열고
